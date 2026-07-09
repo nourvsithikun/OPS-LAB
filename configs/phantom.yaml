@@ -1,0 +1,16 @@
+project: phantom-ops-lab
+mode: simulation
+network_enabled: false
+filesystem_targeting: false
+credential_access: false
+persistence: false
+evasion: false
+
+visual_noise:
+  fake_entropy_threshold: 7.0
+  terminal_speed: dramatic
+  alert_words:
+    - phantom
+    - ghost
+    - shadow
+    - anomaly

@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "id": "evt-001",
+      "type": "mock-login-spike",
+      "severity": "high",
+      "source": "example.invalid"
+    },
+    {
+      "id": "evt-002",
+      "type": "fake-memory-noise",
+      "severity": "medium",
+      "source": "local-sim"
+    },
+    {
+      "id": "evt-003",
+      "type": "ghost-beacon-print",
+      "severity": "critical",
+      "source": "blackhole.local"
+    }
+  ]
+}

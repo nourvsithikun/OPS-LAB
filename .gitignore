@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+phantom_report.json
+samples/generated_noise.txt
+.env
